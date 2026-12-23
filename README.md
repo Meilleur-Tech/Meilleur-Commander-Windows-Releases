@@ -1,5 +1,7 @@
 # Fabric Commander für Windows
 
+[![Fabric Commander MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/live.meilleur/fabric-commander/badges/score.svg)](https://glama.ai/mcp/connectors/live.meilleur/fabric-commander)
+
 Hier findest du die Windows-Downloads und Anleitungen für Fabric Commander.
 
 ## Downloads
