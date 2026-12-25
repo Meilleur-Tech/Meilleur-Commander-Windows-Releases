@@ -1,5 +1,15 @@
 # Neuerungen bei Fabric Commander für Windows
 
+## 2.2.15 (x64, stabile Version)
+
+- Anmeldung mit dem Konto: Code im Browser bestätigen, auch am Handy, ohne Serveradresse
+- Mit Konto entscheidest du, was die KI darf: „Nur Status ansehen“ oder „Auch Dateien und Befehle“; ohne Auswahl bleibt alles gesperrt
+- Neues Aussehen von App und Setup
+- Eine Geräte- oder Kontosperre wird angezeigt
+- Updates kommen immer aus dem öffentlichen Kanal, auch ohne Verbindung
+
+Umstieg von 2.2.10: erst trennen und entfernen, dann neu installieren. [Schritte](docs/INSTALLATION.md)
+
 ## 2.2.10 (x64 und ARM64, stabile Version)
 
 - Einheitliche aktuelle Windows-Version für x64 und ARM64

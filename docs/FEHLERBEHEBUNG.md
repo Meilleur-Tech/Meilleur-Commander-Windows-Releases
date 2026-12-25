@@ -2,11 +2,19 @@
 
 ## Gerät verbindet sich nicht
 
-Prüfe die eingestellte Gateway-Adresse und die Netzwerkverbindung. Öffne den Kopplungsvorgang erneut und verwende einen aktuell angezeigten Code. Ältere Codes können ablaufen.
+Prüfe die Netzwerkverbindung, mit eigenem Gateway auch die eingestellte Adresse. Starte die Anmeldung oder Kopplung erneut und verwende einen aktuell angezeigten Code. Ältere Codes können ablaufen.
+
+## Die KI bekommt keinen Zugriff
+
+Mit Konto (ab 2.2.15) ist ohne Auswahl alles gesperrt. Öffne die Einstellungen und wähle dort den Zugriff aus.
 
 ## Keine Updates gefunden
 
-Nicht jede neue Download-Version ist für jedes Gerät freigegeben. Prüfe die Verbindung zum eingerichteten Gateway und öffne **Einstellungen → Update & Wartung → Nach Updates suchen** erneut.
+Nicht jede neue Download-Version ist für jedes Gerät freigegeben. Prüfe die Internetverbindung und öffne **Einstellungen → Update & Wartung → Nach Updates suchen** erneut.
+
+## „Updatequelle nicht erreichbar“, obwohl das Internet geht
+
+Auf manchen frisch installierten Windows-Rechnern fehlt der App ein Zertifikat, das Windows erst bei Bedarf nachlädt. Die Updateprüfung schlägt dann fehl, Anmeldung und Verbindung sind davon nicht betroffen. Bitte bis zur nächsten Version auf der [Downloadseite](../README.md) nachsehen, ob es eine neuere Version gibt. Die nächste Version behebt das.
 
 ## Zertifikats- oder HTTPS-Fehler
 

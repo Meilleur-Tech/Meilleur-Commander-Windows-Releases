@@ -8,16 +8,19 @@ Hier findest du die Windows-Downloads und Anleitungen für Fabric Commander.
 
 | Windows-Version | Veröffentlichung | Download |
 |---|---|---|
-| **Windows x64, Version 2.2.10** | Aktuelle stabile Version · GitHub Latest | [x64 herunterladen](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/tag/windows-client-v2.2.10) |
-| **Windows ARM64, Version 2.2.10** | Aktuelle stabile ARM64-Version | [ARM64 herunterladen](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/tag/windows-client-arm64-v2.2.10) |
+| **Windows x64, Version 2.2.15** | Aktuelle stabile Version · GitHub Latest | [Setup für x64 herunterladen](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/download/windows-client-v2.2.15/Meilleur-Commander-Client-Windows-x86_64-2.2.15-Setup.exe) · [Neuerungen und Prüfsummen](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/tag/windows-client-v2.2.15) |
+| **Windows ARM64, Version 2.2.10** | Bleibt vorerst bei 2.2.10, ohne Anmeldung mit Konto | [ARM64 herunterladen](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/tag/windows-client-arm64-v2.2.10) |
 
 **Wichtig:** Für normale Installationen die zu deiner CPU passende stabile Version verwenden. Frühere Testversionen bleiben unter [Releases](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases) erreichbar.
+
+**Von 2.2.10 auf 2.2.15 (x64):** Bitte nicht über die Update-Funktion aktualisieren, das ist nicht getestet. Erst in der App „Logout / Gerät trennen“ wählen, dann die App entfernen, dann 2.2.15 installieren. [Schritte](docs/INSTALLATION.md)
 
 ## Funktionen
 
 - Native Windows-Anwendung mit grafischer Oberfläche
-- Verbindung über den konfigurierten Fabric-Commander-Verbindungsweg
-- Geräteverbindung über einen Kopplungscode
+- Ab 2.2.15 (x64): Anmeldung mit dem Konto, der Code wird im Browser bestätigt, auch am Handy
+- Ab 2.2.15 (x64), mit Konto: Du entscheidest, was die KI darf. Ohne Auswahl bleibt alles gesperrt
+- Verbindung mit einem eigenen Gateway über einen Kopplungscode
 - Updateprüfung aus der Anwendung über signierte öffentliche Stable-Kanäle, auch wenn das Gateway vorübergehend nicht erreichbar ist
 - Wiederherstellung der vorherigen Programmversion, sofern verfügbar
 
@@ -25,7 +28,7 @@ Hier findest du die Windows-Downloads und Anleitungen für Fabric Commander.
 
 1. Den passenden Download für **x64** oder **ARM64** öffnen.
 2. Die Datei mit der Endung **Setup.exe** herunterladen und starten.
-3. Den angebotenen Verbindungsweg auswählen und den Kopplungscode verwenden.
+3. Ab 2.2.15: „Mit Kundenkonto“ stehen lassen, installieren, dann in der App „Mit Konto anmelden“ wählen. Mit eigenem Gateway: „Eigenes Gateway“ wählen. Bei 2.2.10 (ARM64) den angebotenen Verbindungsweg und den Kopplungscode verwenden.
 4. Updates später in der Anwendung unter **Einstellungen → Update & Wartung → Nach Updates suchen** prüfen.
 
 ZIP-Dateien sind Updatepakete für die Anwendung und normalerweise nicht für eine manuelle Installation gedacht.
@@ -34,4 +37,4 @@ ZIP-Dateien sind Updatepakete für die Anwendung und normalerweise nicht für ei
 
 [Installation](docs/INSTALLATION.md) · [Neuerungen](CHANGELOG.md) · [Fehlerbehebung](docs/FEHLERBEHEBUNG.md) · [Sicherheit und Kompatibilität](docs/SICHERHEIT-UND-KOMPATIBILITAET.md)
 
-Die Downloads enthalten die für sichere Updates benötigten Signatur- und Prüfinformationen. Das Installationsprogramm besitzt derzeit keine Windows-Authenticode-Signatur. Lade es ausschließlich von dieser offiziellen Veröffentlichungsseite herunter.
+Die Downloads enthalten die für sichere Updates benötigten Signatur- und Prüfinformationen. Das Installationsprogramm besitzt derzeit keine Windows-Authenticode-Signatur, deshalb warnt Windows beim Start vor einem unbekannten Herausgeber. Lade es ausschließlich von dieser offiziellen Veröffentlichungsseite herunter.
