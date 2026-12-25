@@ -5,17 +5,17 @@
   "release": {
     "arch": "x86_64",
     "artifact_source": {
-      "client_build": "sha256:b6b58c4c237028b75b7d55b86219f96907aa582764873113ac3694a29114fc5c",
-      "client_version": "2.2.10",
+      "client_build": "sha256:4436ccb98cb90195d4437ada1fe448b645bb0580319790d8be36719178f5c426",
+      "client_version": "2.2.15",
       "schema": "meilleur-client-release-artifact-source/v1",
-      "sha256": "d35e7a8b64e6fc455aa2e40d4ae197a73238a552e0258332d45c14ded1908e2f",
-      "source_commit": "166e2d64f9134ae113d7fa5014d96219b76c4b48",
-      "url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/download/windows-client-v2.2.10/Meilleur-Commander-Client-Windows-x86_64-2.2.10.zip",
+      "sha256": "41f019bb1b82861c52401b8328299d379581a01a667a567283fe0bfec4a6c0a7",
+      "source_commit": "44786086c3adb547ee3af58cc21beb0d8c723786",
+      "url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/download/windows-client-v2.2.15/Meilleur-Commander-Client-Windows-x86_64-2.2.15.zip",
       "version": 1
     },
-    "asset_size_bytes": 11782177,
-    "asset_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/download/windows-client-v2.2.10/Meilleur-Commander-Client-Windows-x86_64-2.2.10.zip",
-    "client_build": "sha256:b6b58c4c237028b75b7d55b86219f96907aa582764873113ac3694a29114fc5c",
+    "asset_size_bytes": 12238529,
+    "asset_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/download/windows-client-v2.2.15/Meilleur-Commander-Client-Windows-x86_64-2.2.15.zip",
+    "client_build": "sha256:4436ccb98cb90195d4437ada1fe448b645bb0580319790d8be36719178f5c426",
     "compatibility": {
       "bridge_protocol": {
         "maximum": 1,
@@ -29,8 +29,8 @@
     "manifest": {
       "arch": "x86_64",
       "artifact": "package.zip",
-      "client_build": "sha256:b6b58c4c237028b75b7d55b86219f96907aa582764873113ac3694a29114fc5c",
-      "client_version": "2.2.10",
+      "client_build": "sha256:4436ccb98cb90195d4437ada1fe448b645bb0580319790d8be36719178f5c426",
+      "client_version": "2.2.15",
       "compatibility": {
         "bridge_protocol": {
           "maximum": 1,
@@ -43,22 +43,22 @@
       },
       "os": "windows",
       "schema": "meilleur-client-release/v2",
-      "sha256": "d35e7a8b64e6fc455aa2e40d4ae197a73238a552e0258332d45c14ded1908e2f",
+      "sha256": "41f019bb1b82861c52401b8328299d379581a01a667a567283fe0bfec4a6c0a7",
       "signature": {
         "algorithm": "rsa-sha256",
         "key_id": "mc-client-caf94007b07dc90b",
-        "value": "FBqg3x6LJecb3G2Yh/H126+86cRPAnlc+2D8aRIvI+vK4vpCv2qg+oud1hJKDxjXAtYCDHx1Z+IpcT5GzqQevxkEHHSOXiiL8oMhEXTYV67W1oJVN6/99CQnyDPt3LAytnCjAt/kvYaiGkb6lzS2acmAviER5SXpBSCf25py/7+tCpGivc8SHvQkTH+Uj39z/a/XsxfEuRnu7JZcO8RPPj/Ke9VsP7OC/zputnADd0zA5uEp/16XGCJ4tuELmtpNzOf9MjhVKZmfzNB9HQ/UikvOyGL47tUX+8LkXqg3/ZcwdhtXkRbCo1pEgXZmRD1Rug6OZUBY7fszp8My98HEQ1MEimZA2nIVaO4MbTAvV1wJjYQhjOQDMr7wESHyEp9YQhAKqjnh0YNzoQoZT+wJivRaFB9XLoehVrvn564Ab68ko9fhdb5EjL9gsnFLYrziZquhq23D2xqflzZBGldTqNnzbxsyRB1/8P4AF3bZ609uzjFUW8BfrHNz3eO2RW/Y"
+        "value": "FGXe8JLWK5QttbOaZpMSdTAEclWE3XtLOoqWbR/vyAbc3TX5h2hMqiOkXnFBy1CdseogPN7ZZWPrYANxHxkK1rRCOMYrs52MiUzGm0Xyb2HnBmLYG7+/s0u2z/PbXwO3EZ4fAPFXFOBf4bPyTC+7w0sdxJnkSTA1xX83+N11oB+PJAZV9OiUYU3ZsT2/bh3kRw3olo7+zlGnqDNlAtUgxGs/VYSKJUXCJLJWkbmwU1Mxqk4pM/n49IrW6gx6ma/cvWvZvEh5iKQpL5KP3mPuIwJ1+yIveChKWv2Y59sfuRmtX5SKW7a6wjvfUaeDEFwgq5Cfolp3kD+lcFe9Qf4kuYCT2EzjehWyrV7J04ad9lNTHnophy1Ool+VB5pRfxUwfo1yIAebMjNaA2ztguPhasVPLeOJIgPxqbGpH4KvzjN9wGoxyLm1P/fi6whqWwuN5A8AHaHetO8GYwcdYulimZQkWXKR51it0GbxjLpKH5Ri192Y6Cd0xzacsK+rsKWD"
       },
-      "source_commit": "166e2d64f9134ae113d7fa5014d96219b76c4b48",
+      "source_commit": "44786086c3adb547ee3af58cc21beb0d8c723786",
       "version": 2
     },
     "manifest_key_id": "mc-client-caf94007b07dc90b",
-    "manifest_sha256": "52e4b06494b28b6a8371897989c74995a80eae3eeb30a8492d657b60979a221b",
-    "sha256": "d35e7a8b64e6fc455aa2e40d4ae197a73238a552e0258332d45c14ded1908e2f",
-    "source_commit": "166e2d64f9134ae113d7fa5014d96219b76c4b48",
-    "supersedes": "2.2.3",
-    "tag": "windows-client-v2.2.10",
-    "version": "2.2.10"
+    "manifest_sha256": "04477892c9c5f4b637ef743dda0d3e39a729c97e1652cd1359d88dc6967bc7ed",
+    "sha256": "41f019bb1b82861c52401b8328299d379581a01a667a567283fe0bfec4a6c0a7",
+    "source_commit": "44786086c3adb547ee3af58cc21beb0d8c723786",
+    "supersedes": "2.2.10",
+    "tag": "windows-client-v2.2.15",
+    "version": "2.2.15"
   },
   "schema": "meilleur-client-public-release-index/v1",
   "status": "published"
