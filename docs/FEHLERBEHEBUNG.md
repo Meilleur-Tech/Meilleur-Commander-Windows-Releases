@@ -12,9 +12,9 @@ Mit Konto (ab 2.2.15) ist ohne Auswahl alles gesperrt. Öffne die Einstellungen 
 
 Nicht jede neue Download-Version ist für jedes Gerät freigegeben. Prüfe die Internetverbindung und öffne **Einstellungen → Update & Wartung → Nach Updates suchen** erneut.
 
-## „Updatequelle nicht erreichbar“, obwohl das Internet geht
+## „Updatequelle nicht erreichbar“ in 2.2.15, obwohl das Internet geht
 
-Auf manchen frisch installierten Windows-Rechnern fehlt der App ein Zertifikat, das Windows erst bei Bedarf nachlädt. Die Updateprüfung schlägt dann fehl, Anmeldung und Verbindung sind davon nicht betroffen. Bitte bis zur nächsten Version auf der [Downloadseite](../README.md) nachsehen, ob es eine neuere Version gibt. Die nächste Version behebt das.
+Auf manchen frisch installierten Windows-Rechnern fehlt der App ein Zertifikat, das Windows erst bei Bedarf nachlädt. Die Updateprüfung schlägt dann fehl, Anmeldung und Verbindung sind davon nicht betroffen. 2.3.0 behebt das. Bitte 2.3.0 von der [Downloadseite](../README.md) neu installieren.
 
 ## Zertifikats- oder HTTPS-Fehler
 

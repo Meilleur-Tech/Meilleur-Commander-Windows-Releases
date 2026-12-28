@@ -1,5 +1,15 @@
 # Neuerungen bei Fabric Commander für Windows
 
+## 2.3.0 (x64, stabile Version)
+
+- Nach dem Setup von Hand geht das Fenster auf; unverbunden steht Verbinden oder Anmelden oben
+- Die Gateway-Adresse geht auch mit `/mcp`
+- Ein KI-Befehl kann die Freigabe nicht mehr direkt erweitern; ein vollständiger Schutz ist das nicht
+- Der Client startet auch auf stark ausgelasteten Computern zuverlässiger
+- Die Updateprüfung geht auch auf frisch installierten Windows-Rechnern, denen ein Zertifikat fehlt
+
+Umstieg von 2.2.15 oder 2.2.10: bitte einmal neu installieren. [Schritte](docs/INSTALLATION.md)
+
 ## 2.2.15 (x64, stabile Version)
 
 - Anmeldung mit dem Konto: Code im Browser bestätigen, auch am Handy, ohne Serveradresse
