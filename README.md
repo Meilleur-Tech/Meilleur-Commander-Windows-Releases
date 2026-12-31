@@ -8,12 +8,14 @@ Hier findest du die Windows-Downloads und Anleitungen für Fabric Commander.
 
 | Windows-Version | Veröffentlichung | Download |
 |---|---|---|
-| **Windows x64, Version 2.3.0** | Aktuelle stabile Version · GitHub Latest | [Setup für x64 herunterladen](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/download/windows-client-v2.3.0/Meilleur-Commander-Client-Windows-x86_64-2.3.0-Setup.exe) · [Neuerungen und Prüfsummen](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/tag/windows-client-v2.3.0) |
+| **Windows x64, Version 2.3.1** | Aktuelle stabile Version · GitHub Latest | [Setup für x64 herunterladen](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/download/windows-client-v2.3.1/Meilleur-Commander-Client-Windows-x86_64-2.3.1-Setup.exe) · [Neuerungen und Prüfsummen](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/tag/windows-client-v2.3.1) |
 | **Windows ARM64, Version 2.2.10** | Bleibt vorerst bei 2.2.10, ohne Anmeldung mit Konto | [ARM64 herunterladen](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases/tag/windows-client-arm64-v2.2.10) |
 
 **Wichtig:** Für normale Installationen die zu deiner CPU passende stabile Version verwenden. Frühere Testversionen bleiben unter [Releases](https://github.com/Meilleur-Tech/Meilleur-Commander-Windows-Releases/releases) erreichbar.
 
-**Umstieg auf 2.3.0 (x64):** Bitte einmal neu installieren. Erst in der App trennen, dann die App entfernen, dann 2.3.0 installieren und neu anmelden oder koppeln. [Schritte](docs/INSTALLATION.md)
+**Von 2.3.0 (x64):** in der App aktualisieren, unter **Einstellungen → Update & Wartung → Nach Updates suchen**, dann **Update installieren**.
+
+**Von einer älteren Version (x64):** bitte einmal neu installieren. Erst in der App trennen, dann die App entfernen, dann 2.3.1 installieren und neu anmelden oder koppeln. [Schritte](docs/INSTALLATION.md)
 
 ## Funktionen
 

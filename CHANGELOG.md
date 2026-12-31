@@ -1,5 +1,17 @@
 # Neuerungen bei Fabric Commander für Windows
 
+## 2.3.1 (x64, stabile Version)
+
+- Ausgaben langer Aufgaben kommen so an, wie das Programm sie geschrieben hat
+- Befehle mit Anführungszeichen werden so ausgeführt, wie sie geschrieben sind
+- Beim Entfernen eines Geräts mit Konto fragt der Client, ob es abgemeldet werden soll; „Nein“ ist vorgewählt, „Ja“ löscht auch die Daten
+- Hält ein Programm eine ältere Sicherung fest, läuft das Update trotzdem durch
+- Aktivitätsverlauf in der App schalten und löschen
+- Eine abgelehnte Anmeldung nennt im Fenster, soweit bekannt, Grund und nächsten Schritt
+- Weist der Dienst ein Gerät ab, nennt die App den nächsten Schritt
+
+Von 2.3.0 in der App aktualisieren, von älteren Versionen einmal neu installieren. [Schritte](docs/INSTALLATION.md)
+
 ## 2.3.0 (x64, stabile Version)
 
 - Nach dem Setup von Hand geht das Fenster auf; unverbunden steht Verbinden oder Anmelden oben

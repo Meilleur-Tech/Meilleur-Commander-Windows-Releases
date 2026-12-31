@@ -10,21 +10,25 @@
 
 Windows warnt beim Start des Setups vor einem unbekannten Herausgeber: „Weitere Informationen“, dann „Trotzdem ausführen“.
 
-Aktuell sind **2.3.0** für x64 und **2.2.10** für ARM64. Frühere Testversionen sind nicht die aktuellen Downloads. Wähle ausschließlich die Variante, die zu deinem Windows-Gerät passt.
+Aktuell sind **2.3.1** für x64 und **2.2.10** für ARM64. Frühere Testversionen sind nicht die aktuellen Downloads. Wähle ausschließlich die Variante, die zu deinem Windows-Gerät passt.
 
-## Von 2.2.15 oder 2.2.10 auf 2.3.0 (x64)
+## Von 2.3.0 auf 2.3.1 (x64)
 
-Die alte App zeigt 2.3.0 als Update an. Bitte einmal neu installieren, das Update aus der alten App haben wir nicht vollständig geprüft:
+In der App **Einstellungen → Update & Wartung → Nach Updates suchen** öffnen, dann **Update installieren**. Kopplung und Anmeldung bleiben erhalten. Den Computer direkt nach dem Update nicht hart ausschalten.
+
+## Von 2.2.15 oder 2.2.10 auf 2.3.1 (x64)
+
+Bitte einmal neu installieren:
 
 1. In den Einstellungen der alten App das Gerät trennen.
 2. Den Commander unter Einstellungen, Apps, Installierte Apps entfernen.
-3. 2.3.0 installieren und neu anmelden oder koppeln.
+3. 2.3.1 installieren und neu anmelden oder koppeln.
 
 Ohne Schritt 1 kann die alte Kopplung danach wieder aktiv sein, das Gerät ist dann nicht gesperrt.
 
 ## Entfernen
 
-Mit Konto zuerst in der App „Logout / Gerät trennen“ wählen, sonst bleibt das Gerät im Konto. Dann unter Einstellungen, Apps, Installierte Apps entfernen.
+Unter Einstellungen, Apps, Installierte Apps entfernen. Bei einem Gerät mit Konto fragt 2.3.1, ob es abgemeldet werden soll. „Nein“ ist vorgewählt: Das Gerät bleibt im Konto, eine neue Installation nutzt die bisherige Anmeldung. „Ja“ meldet es ab und löscht auch die Daten.
 
 ## Aktualisieren
 

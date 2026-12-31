@@ -12,7 +12,7 @@ Meilleur Commander für Windows wird getrennt für **x64** und **ARM64** angebot
 
 ## Unterstützte Varianten
 
-- **Windows x64:** stabile Version 2.3.0 (Windows 11)
+- **Windows x64:** stabile Version 2.3.1 (Windows 11)
 - **Windows ARM64:** stabile Version 2.2.10
 
 Vor einer produktiven Nutzung einer Testversion sollte die Kompatibilität im eigenen Umfeld überprüft werden.

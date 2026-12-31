@@ -14,7 +14,7 @@ Nicht jede neue Download-Version ist für jedes Gerät freigegeben. Prüfe die I
 
 ## „Updatequelle nicht erreichbar“ in 2.2.15, obwohl das Internet geht
 
-Auf manchen frisch installierten Windows-Rechnern fehlt der App ein Zertifikat, das Windows erst bei Bedarf nachlädt. Die Updateprüfung schlägt dann fehl, Anmeldung und Verbindung sind davon nicht betroffen. 2.3.0 behebt das. Bitte 2.3.0 von der [Downloadseite](../README.md) neu installieren.
+Auf manchen frisch installierten Windows-Rechnern fehlt der App ein Zertifikat, das Windows erst bei Bedarf nachlädt. Die Updateprüfung schlägt dann fehl, Anmeldung und Verbindung sind davon nicht betroffen. Seit 2.3.0 ist das behoben. Bitte die aktuelle Version von der [Downloadseite](../README.md) neu installieren.
 
 ## Zertifikats- oder HTTPS-Fehler
 
@@ -23,6 +23,10 @@ Windows muss der Zertifikatskette des verwendeten Gateways vertrauen. Prüfe Dat
 ## Falsche Windows-Version
 
 Verwende für einen normalen x64-Rechner die x64-Setup-Datei. Für Windows-Geräte mit ARM-Prozessor benötigst du die ARM64-Datei. Die Architektur des Setups muss zu deinem Gerät passen.
+
+## „Nicht verbunden“ nach einem Stromausfall
+
+Scheitern auch Anmelden oder Update: erst „Logout / Gerät trennen“ wählen, dann aktualisieren, dann neu verbinden (neu anmelden bzw. neu koppeln).
 
 ## Probleme nach einem Update
 
